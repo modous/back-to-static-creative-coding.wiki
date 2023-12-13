@@ -19,7 +19,7 @@ https://nl.pinterest.com/pin/814096070113325759/
 
 # Ontwerpen
 
-Ik wil op onze wensen list een onclick doen waardoor een pop-art image tevoorschijn komt.
+Ik wil op onze wensen list een onClick doen waardoor de image verandert naar een pop-art image.
 
 Zo ziet de pagina er nu uit:
 
