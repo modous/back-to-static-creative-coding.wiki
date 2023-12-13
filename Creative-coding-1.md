@@ -25,6 +25,9 @@ Zo ziet de pagina er nu uit:
 
 <img width="917" alt="image" src="https://github.com/modous/back-to-static-creative-coding/assets/34092733/2ec67bf4-41d2-4806-b946-5c72748c7ffc">
 
+Dit is mijn breakdown schets:
+
+<img width="697" alt="image" src="https://github.com/modous/back-to-static-creative-coding/assets/34092733/26d05e08-ec60-4e0b-a2a7-bb1e830d48f2">
 
 
 
