@@ -19,6 +19,13 @@ https://nl.pinterest.com/pin/814096070113325759/
 
 # Ontwerpen
 
+Ik wil op onze wensen list een onclick doen waardoor een pop-art image tevoorschijn komt.
+
+Zo ziet de pagina er nu uit:
+
+<img width="917" alt="image" src="https://github.com/modous/back-to-static-creative-coding/assets/34092733/2ec67bf4-41d2-4806-b946-5c72748c7ffc">
+
+
 
 
 
