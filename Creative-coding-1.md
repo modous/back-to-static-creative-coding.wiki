@@ -5,9 +5,11 @@ Ik heb gekozen voor het maken van de creative coding prompt: Sad pop-art list
 Ik heb daarvoor inspiratie opgedaan op het internet en dit is wat ik heb gevonden:
 
 <img width="1421" alt="image" src="https://github.com/modous/back-to-static-creative-coding/assets/34092733/24442181-7f39-460c-889c-18cd044c102e">
-<img width="232" alt="image" src="https://github.com/modous/back-to-static-creative-coding/assets/34092733/36a0c3c1-67f4-4879-93cb-7244004ababf">
 
 <img width="1377" alt="image" src="https://github.com/modous/back-to-static-creative-coding/assets/34092733/f5d25b51-95fc-4a09-9ec5-a73c6851c8ef">
+
+<img width="1411" alt="image" src="https://github.com/modous/back-to-static-creative-coding/assets/34092733/5f1fd195-d74f-4554-8c82-e35771ac659a">
+
 
 https://nl.pinterest.com/pin/814096070113325759/
 
