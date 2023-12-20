@@ -4,14 +4,14 @@ Ik heb gekozen voor: Awful post-apocaliptic rift
 
 Ik heb eerst de woorden opgezocht op internet om een beter beeld te krijgen over wat ik zou gaan maken:
 
-awful:
+## awful:
 
 <img width="705" alt="image" src="https://github.com/modous/back-to-static-creative-coding/assets/34092733/b59d98d4-29b5-41a5-9b42-f931985cef98">
 
 Very bad of unpleasant. 
 
 
-post-apocalyptic:
+## post-apocalyptic:
 
 <img width="1412" alt="image" src="https://github.com/modous/back-to-static-creative-coding/assets/34092733/146f83a8-eadf-44f8-bead-5a629d7c7471">
 
@@ -19,7 +19,8 @@ post-apocalyptic:
 
 een soort achtergelaten verwoeste wereld.
 
-een rift:
+## een rift:
+
 <img width="653" alt="image" src="https://github.com/modous/back-to-static-creative-coding/assets/34092733/1dc41d8c-1176-4d3d-b5f3-f56395c3f913">
 
 een soort doorgang/portaal 
