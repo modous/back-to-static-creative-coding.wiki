@@ -66,3 +66,7 @@ Ik ben allemaal images gaan opzoeken en in elkaar gaan zetten:
 </body>
 ```
 # Testen
+
+Dit is de feedback die ik heb gekregen nadat studenten mijn website hebben bekeken:
+
+<img width="1407" alt="image" src="https://github.com/modous/back-to-static-creative-coding/assets/34092733/33fe8ff0-03c4-40f0-ade3-6d2e399ad2c3">
